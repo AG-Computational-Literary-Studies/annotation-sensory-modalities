@@ -1,0 +1,32 @@
+{
+    "model": "LSX-UniWue/ModernGBERT_134M",
+    "params": {
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0
+    },
+    "seed": 42,
+    "validation_results": {
+        "eval_loss": 0.2876553237438202,
+        "eval_accuracy": 0.89625,
+        "eval_f1": 0.8672,
+        "eval_precision": 0.8575949367088608,
+        "eval_recall": 0.8770226537216829,
+        "eval_runtime": 1.93,
+        "eval_samples_per_second": 414.515,
+        "eval_steps_per_second": 25.907,
+        "epoch": 3.0
+    },
+    "test_results": {
+        "eval_loss": 0.31779828667640686,
+        "eval_accuracy": 0.877,
+        "eval_f1": 0.8404669260700389,
+        "eval_precision": 0.8415584415584415,
+        "eval_recall": 0.8393782383419689,
+        "eval_runtime": 2.4174,
+        "eval_samples_per_second": 413.673,
+        "eval_steps_per_second": 26.061,
+        "epoch": 3.0
+    }
+}

@@ -1,0 +1,846 @@
+[
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.38033148646354675,
+            "eval_accuracy": 0.8775,
+            "eval_f1": 0.9120287253141831,
+            "eval_precision": 0.8927943760984183,
+            "eval_recall": 0.9321100917431193
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.4534344673156738,
+            "eval_accuracy": 0.86875,
+            "eval_f1": 0.9054905490549054,
+            "eval_precision": 0.8886925795053003,
+            "eval_recall": 0.9229357798165138
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.7215521335601807,
+            "eval_accuracy": 0.88375,
+            "eval_f1": 0.9155313351498637,
+            "eval_precision": 0.9064748201438849,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.2319207191467285,
+            "eval_accuracy": 0.885,
+            "eval_f1": 0.916058394160584,
+            "eval_precision": 0.911070780399274,
+            "eval_recall": 0.9211009174311927
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.1339454650878906,
+            "eval_accuracy": 0.8775,
+            "eval_f1": 0.9099264705882353,
+            "eval_precision": 0.9116022099447514,
+            "eval_recall": 0.908256880733945
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.3481040000915527,
+            "eval_accuracy": 0.8675,
+            "eval_f1": 0.9036363636363637,
+            "eval_precision": 0.8954954954954955,
+            "eval_recall": 0.9119266055045872
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.0507948398590088,
+            "eval_accuracy": 0.88625,
+            "eval_f1": 0.9155060352831941,
+            "eval_precision": 0.9266917293233082,
+            "eval_recall": 0.9045871559633027
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.3939255475997925,
+            "eval_accuracy": 0.87,
+            "eval_f1": 0.9040590405904059,
+            "eval_precision": 0.9090909090909091,
+            "eval_recall": 0.8990825688073395
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.42141446471214294,
+            "eval_accuracy": 0.87,
+            "eval_f1": 0.9078014184397163,
+            "eval_precision": 0.8782161234991424,
+            "eval_recall": 0.9394495412844037
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.7070989608764648,
+            "eval_accuracy": 0.8825,
+            "eval_f1": 0.9156193895870736,
+            "eval_precision": 0.8963093145869947,
+            "eval_recall": 0.9357798165137615
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.5991339683532715,
+            "eval_accuracy": 0.885,
+            "eval_f1": 0.9169675090252708,
+            "eval_precision": 0.9023090586145648,
+            "eval_recall": 0.9321100917431193
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.4121706485748291,
+            "eval_accuracy": 0.87125,
+            "eval_f1": 0.9050691244239631,
+            "eval_precision": 0.9092592592592592,
+            "eval_recall": 0.9009174311926605
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.339870423078537,
+            "eval_accuracy": 0.87375,
+            "eval_f1": 0.9063948100092678,
+            "eval_precision": 0.9157303370786517,
+            "eval_recall": 0.8972477064220183
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.9768099784851074,
+            "eval_accuracy": 0.88,
+            "eval_f1": 0.9119266055045872,
+            "eval_precision": 0.9119266055045872,
+            "eval_recall": 0.9119266055045872
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.368949294090271,
+            "eval_accuracy": 0.8825,
+            "eval_f1": 0.9150090415913201,
+            "eval_precision": 0.9019607843137255,
+            "eval_recall": 0.9284403669724771
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 2.1596109867095947,
+            "eval_accuracy": 0.86,
+            "eval_f1": 0.9026086956521739,
+            "eval_precision": 0.8578512396694215,
+            "eval_recall": 0.9522935779816514
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.6460767388343811,
+            "eval_accuracy": 0.8725,
+            "eval_f1": 0.907942238267148,
+            "eval_precision": 0.8934280639431617,
+            "eval_recall": 0.9229357798165138
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.6278756856918335,
+            "eval_accuracy": 0.8675,
+            "eval_f1": 0.9053571428571429,
+            "eval_precision": 0.8817391304347826,
+            "eval_recall": 0.9302752293577982
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.3274379968643188,
+            "eval_accuracy": 0.88,
+            "eval_f1": 0.9124087591240876,
+            "eval_precision": 0.9074410163339383,
+            "eval_recall": 0.9174311926605505
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.1459643840789795,
+            "eval_accuracy": 0.87125,
+            "eval_f1": 0.9072907290729073,
+            "eval_precision": 0.8904593639575972,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.4553523659706116,
+            "eval_accuracy": 0.855,
+            "eval_f1": 0.9001721170395869,
+            "eval_precision": 0.8476499189627229,
+            "eval_recall": 0.9596330275229358
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.8508532643318176,
+            "eval_accuracy": 0.88,
+            "eval_f1": 0.9124087591240876,
+            "eval_precision": 0.9074410163339383,
+            "eval_recall": 0.9174311926605505
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.41650763154029846,
+            "eval_accuracy": 0.86875,
+            "eval_f1": 0.9065004452359751,
+            "eval_precision": 0.8806228373702422,
+            "eval_recall": 0.9339449541284404
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.3813915252685547,
+            "eval_accuracy": 0.86625,
+            "eval_f1": 0.9029918404351768,
+            "eval_precision": 0.8924731182795699,
+            "eval_recall": 0.9137614678899083
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.320704698562622,
+            "eval_accuracy": 0.87375,
+            "eval_f1": 0.90892696122633,
+            "eval_precision": 0.8936170212765957,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.804112195968628,
+            "eval_accuracy": 0.85625,
+            "eval_f1": 0.8975957257346393,
+            "eval_precision": 0.8719723183391004,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.6563754081726074,
+            "eval_accuracy": 0.86375,
+            "eval_f1": 0.9027653880463872,
+            "eval_precision": 0.8784722222222222,
+            "eval_recall": 0.9284403669724771
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.3485504388809204,
+            "eval_accuracy": 0.8725,
+            "eval_f1": 0.9081081081081082,
+            "eval_precision": 0.8920353982300885,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.1743186712265015,
+            "eval_accuracy": 0.87,
+            "eval_f1": 0.9052823315118397,
+            "eval_precision": 0.8987341772151899,
+            "eval_recall": 0.9119266055045872
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.9320672750473022,
+            "eval_accuracy": 0.8725,
+            "eval_f1": 0.9064220183486239,
+            "eval_precision": 0.9064220183486239,
+            "eval_recall": 0.9064220183486239
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.5427165031433105,
+            "eval_accuracy": 0.86875,
+            "eval_f1": 0.902143522833178,
+            "eval_precision": 0.9166666666666666,
+            "eval_recall": 0.8880733944954129
+        }
+    },
+    {
+        "model": "LSX-UniWue/ModernGBERT_134M",
+        "learning_rate": 8e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.2401783466339111,
+            "eval_accuracy": 0.87125,
+            "eval_f1": 0.9079535299374442,
+            "eval_precision": 0.8850174216027874,
+            "eval_recall": 0.9321100917431193
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.37728774547576904,
+            "eval_accuracy": 0.87625,
+            "eval_f1": 0.9113697403760072,
+            "eval_precision": 0.8898601398601399,
+            "eval_recall": 0.9339449541284404
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.6474502682685852,
+            "eval_accuracy": 0.8725,
+            "eval_f1": 0.906934306569343,
+            "eval_precision": 0.9019963702359347,
+            "eval_recall": 0.9119266055045872
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.3655990958213806,
+            "eval_accuracy": 0.88,
+            "eval_f1": 0.9135135135135135,
+            "eval_precision": 0.8973451327433628,
+            "eval_recall": 0.9302752293577982
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.4809487462043762,
+            "eval_accuracy": 0.875,
+            "eval_f1": 0.9097472924187726,
+            "eval_precision": 0.8952042628774423,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.2374764680862427,
+            "eval_accuracy": 0.86875,
+            "eval_f1": 0.9079754601226994,
+            "eval_precision": 0.8691275167785235,
+            "eval_recall": 0.9504587155963303
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.8818078637123108,
+            "eval_accuracy": 0.88375,
+            "eval_f1": 0.9164420485175202,
+            "eval_precision": 0.897887323943662,
+            "eval_recall": 0.9357798165137615
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.2072125673294067,
+            "eval_accuracy": 0.87,
+            "eval_f1": 0.908289241622575,
+            "eval_precision": 0.8743633276740238,
+            "eval_recall": 0.944954128440367
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 2e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.5738372802734375,
+            "eval_accuracy": 0.88375,
+            "eval_f1": 0.9146005509641874,
+            "eval_precision": 0.9154411764705882,
+            "eval_recall": 0.9137614678899083
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.3955988585948944,
+            "eval_accuracy": 0.87,
+            "eval_f1": 0.9071428571428571,
+            "eval_precision": 0.8834782608695653,
+            "eval_recall": 0.9321100917431193
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.8831083178520203,
+            "eval_accuracy": 0.86875,
+            "eval_f1": 0.9037580201649863,
+            "eval_precision": 0.9029304029304029,
+            "eval_recall": 0.9045871559633027
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.7011598348617554,
+            "eval_accuracy": 0.865,
+            "eval_f1": 0.9057591623036649,
+            "eval_precision": 0.8635607321131448,
+            "eval_recall": 0.9522935779816514
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.49560546875,
+            "eval_accuracy": 0.87125,
+            "eval_f1": 0.9067873303167421,
+            "eval_precision": 0.8946428571428572,
+            "eval_recall": 0.9192660550458716
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.056451439857483,
+            "eval_accuracy": 0.87875,
+            "eval_f1": 0.9131602506714414,
+            "eval_precision": 0.8916083916083916,
+            "eval_recall": 0.9357798165137615
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.36623454093933105,
+            "eval_accuracy": 0.87875,
+            "eval_f1": 0.9115770282588879,
+            "eval_precision": 0.9057971014492754,
+            "eval_recall": 0.9174311926605505
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.4758055806159973,
+            "eval_accuracy": 0.8725,
+            "eval_f1": 0.9081081081081082,
+            "eval_precision": 0.8920353982300885,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 3e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.36949267983436584,
+            "eval_accuracy": 0.88,
+            "eval_f1": 0.9128856624319419,
+            "eval_precision": 0.9030520646319569,
+            "eval_recall": 0.9229357798165138
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.2673946619033813,
+            "eval_accuracy": 0.8675,
+            "eval_f1": 0.9048473967684022,
+            "eval_precision": 0.8857644991212654,
+            "eval_recall": 0.9247706422018349
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.913759171962738,
+            "eval_accuracy": 0.85625,
+            "eval_f1": 0.8993875765529309,
+            "eval_precision": 0.8595317725752508,
+            "eval_recall": 0.9431192660550459
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.42167624831199646,
+            "eval_accuracy": 0.8575,
+            "eval_f1": 0.8950276243093923,
+            "eval_precision": 0.8983364140480592,
+            "eval_recall": 0.8917431192660551
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 8,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.750636875629425,
+            "eval_accuracy": 0.86,
+            "eval_f1": 0.899641577060932,
+            "eval_precision": 0.8791593695271454,
+            "eval_recall": 0.9211009174311927
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.8074443340301514,
+            "eval_accuracy": 0.875,
+            "eval_f1": 0.9110320284697508,
+            "eval_precision": 0.8842832469775475,
+            "eval_recall": 0.9394495412844037
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.145424485206604,
+            "eval_accuracy": 0.87375,
+            "eval_f1": 0.9087624209575429,
+            "eval_precision": 0.895017793594306,
+            "eval_recall": 0.9229357798165138
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.0,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 1.3097926378250122,
+            "eval_accuracy": 0.87125,
+            "eval_f1": 0.9086069210292813,
+            "eval_precision": 0.8797250859106529,
+            "eval_recall": 0.9394495412844037
+        }
+    },
+    {
+        "model": "severinsimmler/literary-german-bert",
+        "learning_rate": 5e-05,
+        "per_device_train_batch_size": 16,
+        "weight_decay": 0.05,
+        "warmup_ratio": 0.1,
+        "seed": 42,
+        "validation_results": {
+            "eval_loss": 0.6798379421234131,
+            "eval_accuracy": 0.88375,
+            "eval_f1": 0.9153776160145587,
+            "eval_precision": 0.907942238267148,
+            "eval_recall": 0.9229357798165138,
+            "eval_runtime": 1.3651,
+            "eval_samples_per_second": 586.044,
+            "eval_steps_per_second": 36.628,
+            "epoch": 5.0
+        }
+    }
+]
