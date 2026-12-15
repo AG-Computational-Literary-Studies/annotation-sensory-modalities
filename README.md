@@ -37,33 +37,6 @@ Olfactory labels for all groups are added by `olfactory_classifier` (`oc.annotat
 ---
 
 
----
-
-## Expected directory layout
-
-```
-.
-├── main.py                          # this analysis script
-├── olfactory_classifier.py
-├── sentence_segmenter.py
-├── data/
-│   └── gXIXprose/                   # raw corpus texts (not published)
-├── _data/
-│   ├── annotations_a.xlsx           # dev-set annotations, annotator A
-│   ├── annotations_b.xlsx           # dev-set annotations, annotator B
-│   ├── metadata_updated-v2.xlsx     # corpus metadata
-│   ├── guideline_development_set.xlsx
-│   ├── classification_test_set_a.xlsx
-│   ├── classification_test_set_b.xlsx
-│   ├── classification_test_set.xlsx # final curated annotations
-│   ├── synthetic_annotation_set_annotated.csv
-│   ├── gXIXprose_complete_annotated.csv
-│   └── LLM_annotations/
-│       ├── annotations_guideline_dev_annotations_{modality}.csv
-│       └── annotations_final_test_{modality}.csv
-└── output/
-    └── upset-plot.png
-```
 
 
 ## Citation
