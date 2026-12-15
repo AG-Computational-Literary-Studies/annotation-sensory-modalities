@@ -30,7 +30,7 @@ Each sentence receives a binary label (0/1) per modality, so a sentence can carr
 | Development set | 272 | Human annotators used to develop annotation guidelines and test LLMs (curated) |
 | Classification test set | 500 | Human annotators (curated) |
 | Synthetic annotation set | 5,000 | LLM |
-| Remainder of the corpus | all other sentences | LLM (separate annotation script) |
+| Remainder of the corpus | all other sentences | BERT Classifier (separate annotation script) |
 
 Olfactory labels for all groups are added by `olfactory_classifier` (`oc.annotate_missing`).
 
